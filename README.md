@@ -202,6 +202,17 @@
 </p>
 
 ---
+<!-- ================= CODECHEF DASHBOARD ================= -->
+
+## 🍴 CodeChef Performance
+
+<p align="center">
+  <a href="https://www.codechef.com/users/sreya_r_11">
+    <img src="https://codechef-stats.tashif.codes/sreya_r_11/stats/svg" alt="CodeChef Statistics" />
+  </a>
+</p>
+
+---
 
 
 <!-- ================= CONTRIBUTION GRAPH ================= -->
