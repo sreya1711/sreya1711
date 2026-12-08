@@ -208,10 +208,10 @@
 
 <p align="center">
   <a href="https://www.codechef.com/users/sreya_r_11">
-    <img src="https://codechef-stats.tashif.codes/sreya_r_11/stats/svg" alt="CodeChef Statistics" />
+    <img src="https://codechef-readme-stats.onrender.com/sreya_r_11?v=1"
+         alt="Sreya's CodeChef Stats" />
   </a>
 </p>
-
 ---
 
 
